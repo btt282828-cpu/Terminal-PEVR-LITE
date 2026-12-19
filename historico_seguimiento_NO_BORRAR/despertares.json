@@ -1064,5 +1064,34 @@
 "eslabon": "C5-RETORNO",
 "cascada": "el dinero SUBE hacia el principio (vuelve a chips)"
 }
+},
+{
+"date": "2026-12-18",
+"sym": "SIL",
+"fase": "DESPERTANDO",
+"pts": 10,
+"pre": 0,
+"caida": -41.0,
+"cmf": 0.034,
+"sil": 3,
+"vr": 0.71,
+"huellas": [
+"−41% de su máx 52s (paliza)",
+"30 pts bajo su media histórica",
+"volumen 0.71× — nadie habla de él",
+"8 semanas dormido en Rezagado"
+],
+"px0": 69.56,
+"inval": 58.48,
+"cerrada": false,
+"macro": {
+"usd": "sube",
+"usd_ratio": 106.2,
+"usd_cmf": 0.098,
+"china": "floja",
+"china_cmf": -0.197,
+"eslabon": "C5-RETORNO",
+"cascada": "el dinero SUBE hacia el principio (vuelve a chips)"
+}
 }
 ]
